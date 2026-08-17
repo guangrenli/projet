@@ -1,0 +1,47 @@
+The GLMSELECT Procedure
+
+
+Dependent Variable: price_boxcox
+
+
+Number of Observations Used: 60
+
+  Cross Validation Information   
+
+                   Item     Value
+-----------------------  --------
+Cross Validation Method    Random
+        Number of Folds         5
+
+                                           Class Level Information                                            
+
+                 Class    Levels                                                                        Values
+----------------------  --------  ----------------------------------------------------------------------------
+neighbourhood_cleansed         3   Saint-Jean-Baptiste Saint-Roch Vieux-Québec/Cap-Blanc/Colline parlementaire
+         property_type         3                               Entire apartment Entire condominium Entire loft
+
+                                                                   Stepwise Selection Summary                                                                    
+
+    Step    Action                                      Effect  Number Effects In  R-Square  Adj R-Sq       AIC      AICC       BIC       SBC      C(p)     PRESS
+--------  --------  ------------------------------------------  -----------------  --------  --------  --------  --------  --------  --------  --------  --------
+       1   Entered                                   longitude                  1    0.1980    0.1842  -48.6131  -48.4026  -48.3590  -44.4244   39.0205   27.3409
+       2   Entered                            availability_365                  2    0.3135    0.2894  -55.9383  -55.5097  -55.6502  -49.6552   27.3429   23.6466
+       3   Entered                              minimum_nights                  3    0.4163    0.3851  -63.6759  -62.9487  -62.7703  -55.2986   17.1570   21.0759
+       4   Entered                                accommodates                  4    0.5143    0.4790  -72.6985  -71.5874  -70.2766  -62.2268    7.5509   19.4282
+       5   Entered           neighbourhood_cleansed Saint-Roch                  5    0.5354    0.4924  -73.3725  -71.7876  -70.3079  -60.8064    7.0424   18.6892
+       6   Entered  neighbourhood_cleansed Saint-Jean-Baptiste                  6    0.5555    0.5052  -74.0179  -71.8640  -70.1077  -59.3574    6.6683   18.7746
+
+                     Parameter Estimates                     
+
+Parameter                            Estimate  Standard Error
+---------------------------------  ----------  --------------
+Intercept                          2956.40099       769.26161
+neighbourhood_cleansed Saint-Roch     0.30625         0.19522
+longitude                            41.45606        10.80205
+accommodates                          0.16361        0.053876
+minimum_nights                      -0.023203       0.0068302
+availability_365                    0.0017805      0.00050391
+
+R-Square            0.5354    Adj R-Sq            0.4924
+
+

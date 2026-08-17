@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_glmselect_stepwise",
+  "source_file": "proj.sas",
+  "source_blob_sha": "11ae1fdbf0c94e60075b5421b9ff6b707e8816fc",
+  "source_commit": "a4813fc2cf07c4b5ee3be7572281d78b3ae324a8",
+  "notes": "PROC GLMSELECT block (around line 150) of proj.sas: 5-fold random-cross-validation stepwise selection for price_boxcox against neighbourhood_cleansed, property_type and location/size covariates -- unmodified SELECTION statement. The original PROC IMPORT of donnees.csv is replaced with an inline DATALINES block (the same 60-row 3-neighbourhood/3-property-type sample as t002), since the runner never uploads sibling data files. price_boxcox is computed with a plain log(price) here since the full script's Box-Cox lambda comes from PROC TRANSREG earlier in the pipeline (not reproduced in this bundle); WEIGHT is dropped since the upstream PROC ROBUSTREG weight step is likewise out of scope for this bundle."
+}

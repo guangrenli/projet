@@ -1,0 +1,47 @@
+
+                The MI Procedure - Multiple Imputation
+
+  Method                     FCS
+  Number of Imputations      1
+
+                Missing Data Patterns
+
+
+  Number of observations with missing values: 13
+  Number of complete observations: 47
+
+             Missing Data Pattern
+
+  Variable     N Miss   Pct Miss
+  ---------  --------  ---------
+  host_response_time       0       0.0%
+  host_response_rate       6      10.0%
+  host_acceptance_rate       4       6.7%
+  latitude          0       0.0%
+  longitude         0       0.0%
+  accommodates       0       0.0%
+  beds              0       0.0%
+  minimum_nights       0       0.0%
+  maximum_nights       0       0.0%
+  availability_365       0       0.0%
+  number_of_reviews       0       0.0%
+  review_scores_rating       8      13.3%
+  reviews_per_month       8      13.3%
+  year              0       0.0%
+
+
+  Obs  _Imputation_  host_response_time  host_response_rate  host_acceptance_rate  latitude  longitude  accommodates  beds  minimum_nights  maximum_nights  availability_365  number_of_reviews  review_scores_rating  reviews_per_month  year
+-----  ------------  ------------------  ------------------  --------------------  --------  ---------  ------------  ----  --------------  --------------  ----------------  -----------------  --------------------  -----------------  ----
+    1             1                                      90                   100  46.81219  -71.23081             2     1              32            1125                 1                 46                  4.96               1.58     5
+    2             1  within an hour                      99                   100  46.81572  -71.22601             4     1               1            1139               316                302                  4.77               5.49     6
+    3             1  within an hour                     100                    99  46.81455   -71.2221             4     1               1            1125                27                 73                  4.79               2.96     3
+    4             1  within an hour                     100                   100  46.81283  -71.22574             4     2               1            1125               347                  0                     5               0.35     7
+    5             1  within a few hours                 100                    98  46.80564  -71.21806             3     1               2              30               307                300                  4.79               4.25     7
+    6             1  within an hour                      93                    91  46.81686  -71.20484             4     1               2            1125               136                 45                  4.71               0.78     6
+    7             1  within an hour                      93                   100   46.8115  -71.22049             4     2               1            1125               349                  0                     5               0.45     2
+    8             1  within an hour                     100                    75  46.81434  -71.20677             4     2              30            1125               297                  1                     5                0.1     3
+    9             1  within a day                       100                    67  46.81326  -71.20803             2     1               2            1125                 0                125                  4.78               2.09     5
+   10             1                                      90                   100  46.81688  -71.21957             2     1               1            1125               187                  9                  4.89               0.45     2
+
+... 50 more observations (showing 10 of 60)
+

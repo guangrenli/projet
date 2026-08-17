@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA data
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: Read 60 rows from DATALINES.
+NOTE: Wrote data (60 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: PROC GLM data=data
+
+NOTE: OUTPUT dataset written to: /tmp/work/r_89d66fb58c9c46c2a1c06f7c3ffbd618/work/09ebc009-8f1d-4024-95a1-ace067482e53/verif1.avro
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: ODS plot written: glm_lsmeans_neighbourhood_cleansed.spec.json
+NOTE: ODS plot written: glm_lsmeans_property_type.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC PRINT data=verif1
+
+NOTE: PROC PRINT completed: 10 observations printed, 9 variables
