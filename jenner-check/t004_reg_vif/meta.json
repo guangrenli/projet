@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_reg_vif",
+  "source_file": "proj.sas",
+  "source_blob_sha": "11ae1fdbf0c94e60075b5421b9ff6b707e8816fc",
+  "source_commit": "a4813fc2cf07c4b5ee3be7572281d78b3ae324a8",
+  "notes": "Closing PROC REG block (line 227) of proj.sas: price_boxcox regressed on accommodates, minimum_nights, reviews_per_month and availability_365 with VIF/tolerance/collinearity diagnostics -- unmodified MODEL statement and options. The original PROC IMPORT of donnees.csv is replaced with an inline DATALINES block (40 rows sampled from the repo's own donnees.csv, filtered to rows with a numeric reviews_per_month), since the runner never uploads sibling data files. price_boxcox uses a plain log(price) transform since the full script's Box-Cox lambda comes from PROC TRANSREG earlier in the pipeline (not reproduced here), and WEIGHT is dropped since the upstream PROC ROBUSTREG weight step is likewise out of scope for this bundle."
+}

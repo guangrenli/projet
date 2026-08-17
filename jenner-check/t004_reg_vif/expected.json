@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T15:14:00Z",
+  "_captured_run_id": "r_cc51b11905ec45709263839c32c6c51a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 40 rows from DATALINES.",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC REG ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

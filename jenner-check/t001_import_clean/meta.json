@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_clean",
+  "source_file": "proj.sas",
+  "source_blob_sha": "11ae1fdbf0c94e60075b5421b9ff6b707e8816fc",
+  "source_commit": "a4813fc2cf07c4b5ee3be7572281d78b3ae324a8",
+  "notes": "Lines 1-45 of proj.sas: the host_response_rate/host_acceptance_rate percent-string cleanup, the host_response_time N/A recode, the price-missing filter, and the summary PROC MEANS -- unmodified logic. The original PROC IMPORT of donnees.csv is replaced with an inline DATALINES block (30 rows randomly sampled from the repo's own donnees.csv, 2322 rows of Quebec City Airbnb listings), since the shipped runner never uploads sibling data files -- only script.sas + autoexec.sas are sent."
+}

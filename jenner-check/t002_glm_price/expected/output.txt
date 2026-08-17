@@ -1,0 +1,106 @@
+                                              The GLM Procedure                                               
+                                           Class Level Information                                            
+
+Class                     Levels  Values                                                                      
+----------------------  --------  ----------------------------------------------------------------------------
+neighbourhood_cleansed         3  Saint-Jean-Baptiste Saint-Roch Vieux-Québec/Cap-Blanc/Colline parlementaire 
+property_type                  3  Entire apartment Entire condominium Entire loft                             
+
+Number of Observations Read        60
+Number of Observations Used        60
+
+                            The GLM Procedure                             
+                        Dependent Variable: price                         
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   8    542372.53443  67796.56680      6.52    <.0001
+Error                  51    530134.79891  10394.79998                    
+Corrected Total        59   1072507.33333                                 
+
+R-Square  Coeff Var    Root MSE  price Mean
+--------  ---------  ----------  ----------
+0.505705   52.10642  101.954892  195.666667
+
+Source                        DF     Type I SS   Mean Square   F Value    Pr > F
+----------------------  --------  ------------  ------------  --------  --------
+neighbourhood_cleansed         2   43676.48485   21838.24242      2.10    0.1328
+property_type                  2   89529.23212   44764.61606      4.31    0.0187
+longitude                      1  235599.40362  235599.40362     22.67    <.0001
+accommodates                   1   57347.38410   57347.38410      5.52    0.0227
+minimum_nights                 1   25533.34211   25533.34211      2.46    0.1232
+availability_365               1   90686.68763   90686.68763      8.72    0.0047
+
+Source                        DF  Type III SS  Mean Square   F Value    Pr > F
+----------------------  --------  -----------  -----------  --------  --------
+neighbourhood_cleansed         2  30154.34870  15077.17435      1.45    0.2440
+property_type                  2  11955.50957   5977.75479      0.58    0.5663
+longitude                      1  95858.65210  95858.65210      9.22    0.0038
+accommodates                   1  66054.54760  66054.54760      6.35    0.0149
+minimum_nights                 1  23712.38514  23712.38514      2.28    0.1371
+availability_365               1  90686.68763  90686.68763      8.72    0.0047
+
+                                                 Parameter Estimates                                                  
+
+Parameter                                                                 Estimate  Standard Error   t Value  Pr > |t|
+--------------------------------------------------------------------  ------------  --------------  --------  --------
+Intercept                                                             738973.27551    243351.86246      3.04    0.0038
+neighbourhood_cleansed Saint-Roch                                         19.97280        41.11931      0.49    0.6292
+neighbourhood_cleansed Vieux-Québec/Cap-Blanc/Colline parlementaire      -86.79522        59.39695     -1.46    0.1501
+property_type Entire condominium                                         -77.25473        72.30801     -1.07    0.2904
+property_type Entire loft                                                 -5.08775        38.24995     -0.13    0.8947
+longitude                                                              10375.50312      3416.65852      3.04    0.0038
+accommodates                                                              30.21177        11.98486      2.52    0.0149
+minimum_nights                                                            -2.71270         1.79606     -1.51    0.1371
+availability_365                                                           0.29902         0.10124      2.95    0.0047
+
+                           Least Squares Means for neighbourhood_cleansed                           
+
+neighbourhood_cleansed                         price LSMEAN  Standard Error  Pr > |t|  LSMEAN Number
+---------------------------------------------  ------------  --------------  --------  -------------
+Saint-Jean-Baptiste                                207.9010         44.0620    <.0001              1
+Saint-Roch                                         227.8738         40.7313    <.0001              2
+Vieux-Québec/Cap-Blanc/Colline parlementaire       121.1058         38.9215    0.0030              3
+
+Least Squares Means for effect neighbourhood_cleansed
+ Pr > |t| for H0: LSMean(i)=LSMean(j) 
+
+i/j              1         2         3
+--------  --------  --------  --------
+1                     0.6292    0.1501
+2           0.6292              0.0978
+3           0.1501    0.0978          
+
+                  Least Squares Means for property_type                  
+
+property_type       price LSMEAN  Standard Error  Pr > |t|  LSMEAN Number
+------------------  ------------  --------------  --------  -------------
+Entire apartment        213.0743         17.5534    <.0001              1
+Entire condominium      135.8196         70.0794    0.0582              2
+Entire loft             207.9866         34.8142    <.0001              3
+
+Least Squares Means for effect property_type
+ Pr > |t| for H0: LSMean(i)=LSMean(j) 
+
+i/j              1         2         3
+--------  --------  --------  --------
+1                     0.2904    0.8947
+2           0.2904              0.3743
+3           0.8947    0.3743          
+
+
+  Obs                         neighbourhood_cleansed       property_type  longitude  accommodates  minimum_nights  availability_365  price         predite         residus1
+-----  ---------------------------------------------  ------------------  ---------  ------------  --------------  ----------------  -----  --------------  ---------------
+    1  Saint-Roch                                     Entire loft         -71.23081             2              32                 1     80  -93.4147844503   173.4147844503
+    2  Saint-Roch                                     Entire loft         -71.22601             4               1               316     96  195.0951176181   -99.0951176181
+    3  Saint-Roch                                     Entire apartment     -71.2221             4               1                27    109  154.3351355051   -45.3351355051
+    4  Saint-Roch                                     Entire apartment    -71.22574             4               1               347    350  212.2537868788   137.7462131212
+    5  Vieux-Québec/Cap-Blanc/Colline parlementaire   Entire apartment    -71.21806             3               2               307    129  140.2844864844   -11.2844864844
+    6  Vieux-Québec/Cap-Blanc/Colline parlementaire   Entire apartment    -71.20484             4               2               136    325  256.5284765265    68.4715234735
+    7  Saint-Jean-Baptiste                            Entire loft         -71.22049             4               1               349     93  242.2626627081  -149.2626627081
+    8  Vieux-Québec/Cap-Blanc/Colline parlementaire   Entire condominium  -71.20677             4              30               297    127  131.4353152086    -4.4353152086
+    9  Vieux-Québec/Cap-Blanc/Colline parlementaire   Entire apartment    -71.20803             2               2                 0    100  122.3407542161   -22.3407542161
+   10  Saint-Roch                                     Entire loft         -71.21957             2               1               187    400  162.9166103221   237.0833896779
+
+... 50 more observations (showing 10 of 60)
+

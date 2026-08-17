@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_proc_mi",
+  "source_file": "proj.sas",
+  "source_blob_sha": "11ae1fdbf0c94e60075b5421b9ff6b707e8816fc",
+  "source_commit": "a4813fc2cf07c4b5ee3be7572281d78b3ae324a8",
+  "notes": "PROC MI block (around line 49) of proj.sas: single-imputation (nimpute=1) fully-conditional-specification multiple imputation, with a discriminant-function model for the categorical host_response_time -- unmodified CLASS/FCS/VAR statements and seed. The original PROC IMPORT of donnees.csv is replaced with an inline DATALINES block (the same 60-row 3-neighbourhood/3-property-type sample as t002/t003), since the runner never uploads sibling data files. The sample carries genuine missingness in host_response_rate/host_acceptance_rate/review_scores_rating/reviews_per_month from the source data (13 of 60 rows have at least one missing value), so PROC MI's missing-data-pattern report reflects real gaps rather than synthetic ones."
+}
